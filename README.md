@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 93 | 23 | 43 | 27 |
+| 95 | 23 | 45 | 27 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 12 days | 46 |
+| 1 days | 12 days | 48 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-29 | 2 |
-| 2026-10-30 | 1 |
 | 2026-11-05 | 5 |
 | 2026-11-06 | 2 |
 | 2026-11-07 | 1 |
@@ -29,27 +27,29 @@ Contains topicwise list of solved problems.
 | 2026-11-16 | 1 |
 | 2026-11-19 | 2 |
 | 2026-11-23 | 1 |
+| 2026-11-27 | 1 |
+| 2026-11-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 49 | 53% |
-| String | 35 | 38% |
-| Dynamic Programming | 20 | 22% |
-| Hash Table | 20 | 22% |
+| Array | 51 | 54% |
+| String | 35 | 37% |
+| Dynamic Programming | 21 | 22% |
+| Hash Table | 21 | 22% |
 | Math | 14 | 15% |
 | Sliding Window | 12 | 13% |
 | Stack | 12 | 13% |
 | Bracket Sequences | 11 | 12% |
 | Binary Search | 10 | 11% |
-| Greedy | 9 | 10% |
+| Greedy | 10 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 57 |
+| [Array](Topics/array/) | 60 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 11 |
@@ -62,15 +62,15 @@ Contains topicwise list of solved problems.
 | [Combinatorics](Topics/combinatorics/) | 2 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 4 |
-| [Design](Topics/design/) | 1 |
+| [Design](Topics/design/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 21 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 22 |
 | [Enumeration](Topics/enumeration/) | 4 |
 | [Fermat's Little Theorem](Topics/fermats-little-theorem/) | 1 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Graph Theory](Topics/graph/) | 2 |
-| [Greedy](Topics/greedy/) | 10 |
-| [Hash Table](Topics/hash-table/) | 21 |
+| [Greedy](Topics/greedy/) | 12 |
+| [Hash Table](Topics/hash-table/) | 22 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 6 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 14 |
