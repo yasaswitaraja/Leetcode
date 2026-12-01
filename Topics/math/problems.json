@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-23T15:01:40.811Z",
+  "updatedAt": "2026-12-01T11:34:50.963Z",
   "problems": [
     {
       "frontendId": "12",
@@ -64,6 +64,26 @@
           "path": "0029-divide-two-integers/0029-divide-two-integers.py",
           "sha": "ccd83430b5c1dd9e69819421a773ff2fa2fad85a",
           "lastSyncedAt": "2026-09-30T12:08:12.209Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1201",
+      "title": "Ugly Number III",
+      "slug": "ugly-number-iii",
+      "problemName": "1201-ugly-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/ugly-number-iii/",
+      "folderPath": "1201-ugly-number-iii/",
+      "readmePath": "1201-ugly-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1201-ugly-number-iii.py",
+          "path": "1201-ugly-number-iii/1201-ugly-number-iii.py",
+          "sha": "d34dec5f739d0489f32bf4e43524a531ae198634",
+          "lastSyncedAt": "2026-12-01T11:34:50.963Z"
         }
       ]
     },
