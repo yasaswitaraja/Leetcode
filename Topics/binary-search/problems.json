@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-11-05T15:46:15.600Z",
+  "updatedAt": "2026-12-01T11:34:50.963Z",
   "problems": [
     {
       "frontendId": "4",
@@ -64,6 +64,26 @@
           "path": "0704-binary-search/0704-binary-search.py",
           "sha": "862601449e106a8c66510ec8dbdea008a2fbcd18",
           "lastSyncedAt": "2026-11-05T13:59:44.988Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1201",
+      "title": "Ugly Number III",
+      "slug": "ugly-number-iii",
+      "problemName": "1201-ugly-number-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/ugly-number-iii/",
+      "folderPath": "1201-ugly-number-iii/",
+      "readmePath": "1201-ugly-number-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1201-ugly-number-iii.py",
+          "path": "1201-ugly-number-iii/1201-ugly-number-iii.py",
+          "sha": "d34dec5f739d0489f32bf4e43524a531ae198634",
+          "lastSyncedAt": "2026-12-01T11:34:50.963Z"
         }
       ]
     },
