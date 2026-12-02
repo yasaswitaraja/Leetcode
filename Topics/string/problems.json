@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-19T02:01:37.857Z",
+  "updatedAt": "2026-12-02T16:38:48.132Z",
   "problems": [
     {
       "frontendId": "3",
@@ -484,6 +484,26 @@
           "path": "1190-reverse-substrings-between-each-pair-of-parentheses/1190-reverse-substrings-between-each-pair-of-parentheses.py",
           "sha": "c71bdec363cf0ea0708e8fd3bc067d8676b33863",
           "lastSyncedAt": "2026-09-30T12:11:39.291Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1202",
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "problemName": "1202-smallest-string-with-swaps",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+      "folderPath": "1202-smallest-string-with-swaps/",
+      "readmePath": "1202-smallest-string-with-swaps/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1202-smallest-string-with-swaps.py",
+          "path": "1202-smallest-string-with-swaps/1202-smallest-string-with-swaps.py",
+          "sha": "a899252f28efcc54f8026d7da1bbb7c004389ea8",
+          "lastSyncedAt": "2026-12-02T16:38:48.132Z"
         }
       ]
     },
