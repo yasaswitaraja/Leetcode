@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-11-11T15:04:09.295Z",
+  "updatedAt": "2026-12-04T17:53:33.843Z",
   "problems": [
     {
       "frontendId": "1606",
@@ -104,6 +104,26 @@
           "path": "3691-maximum-total-subarray-value-ii/3691-maximum-total-subarray-value-ii.py",
           "sha": "68f6316a5892566c0563053ae34ac0734009b8dd",
           "lastSyncedAt": "2026-11-06T14:16:32.992Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3947",
+      "title": "Maximum Number of Items From Sale II",
+      "slug": "maximum-number-of-items-from-sale-ii",
+      "problemName": "3947-maximum-number-of-items-from-sale-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/",
+      "folderPath": "3947-maximum-number-of-items-from-sale-ii/",
+      "readmePath": "3947-maximum-number-of-items-from-sale-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3947-maximum-number-of-items-from-sale-ii.py",
+          "path": "3947-maximum-number-of-items-from-sale-ii/3947-maximum-number-of-items-from-sale-ii.py",
+          "sha": "d4b7b6cf9d62c278c54e84f355ce0beb3981b172",
+          "lastSyncedAt": "2026-12-04T17:53:33.843Z"
         }
       ]
     },
