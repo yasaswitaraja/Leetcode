@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-04T17:53:00.606Z",
+  "updatedAt": "2026-12-04T17:54:00.381Z",
   "problems": [
     {
       "frontendId": "4",
@@ -244,6 +244,26 @@
           "path": "3145-find-products-of-elements-of-big-array/3145-find-products-of-elements-of-big-array.py",
           "sha": "96d23bbba1a869650d2b6cdc5346e661762ccb7b",
           "lastSyncedAt": "2026-09-30T12:11:51.547Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3934",
+      "title": "Smallest Unique Subarray",
+      "slug": "smallest-unique-subarray",
+      "problemName": "3934-smallest-unique-subarray",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-unique-subarray/",
+      "folderPath": "3934-smallest-unique-subarray/",
+      "readmePath": "3934-smallest-unique-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3934-smallest-unique-subarray.py",
+          "path": "3934-smallest-unique-subarray/3934-smallest-unique-subarray.py",
+          "sha": "5f598f77d373e6f4f7af3dbf35a1c3786e5e253a",
+          "lastSyncedAt": "2026-12-04T17:54:00.381Z"
         }
       ]
     }
