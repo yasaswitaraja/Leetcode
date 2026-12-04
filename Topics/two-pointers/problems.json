@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-19T01:56:05.869Z",
+  "updatedAt": "2026-12-04T17:51:59.949Z",
   "problems": [
     {
       "frontendId": "5",
@@ -184,6 +184,26 @@
           "path": "2911-minimum-changes-to-make-k-semi-palindromes/2911-minimum-changes-to-make-k-semi-palindromes.py",
           "sha": "12cb2a59480537d3b2f37212c358c11ce676628f",
           "lastSyncedAt": "2026-11-19T01:56:05.869Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3884",
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "problemName": "3884-first-matching-character-from-both-ends",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+      "folderPath": "3884-first-matching-character-from-both-ends/",
+      "readmePath": "3884-first-matching-character-from-both-ends/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3884-first-matching-character-from-both-ends.py",
+          "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.py",
+          "sha": "855fb005e9ef2c5544127bd1db15498366193a07",
+          "lastSyncedAt": "2026-12-04T17:51:59.949Z"
         }
       ]
     }
