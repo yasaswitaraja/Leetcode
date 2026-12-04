@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-01T11:34:50.963Z",
+  "updatedAt": "2026-12-04T17:53:00.606Z",
   "problems": [
     {
       "frontendId": "1201",
@@ -23,7 +23,7 @@
           "filename": "1201-ugly-number-iii.py",
           "path": "1201-ugly-number-iii/1201-ugly-number-iii.py",
           "sha": "d34dec5f739d0489f32bf4e43524a531ae198634",
-          "lastSyncedAt": "2026-12-01T11:34:50.963Z"
+          "lastSyncedAt": "2026-12-04T17:53:00.606Z"
         }
       ]
     }
