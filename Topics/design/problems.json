@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-11-30T10:26:20.228Z",
+  "updatedAt": "2026-12-04T17:53:17.963Z",
   "problems": [
     {
       "frontendId": "1352",
@@ -43,7 +43,7 @@
           "filename": "1357-apply-discount-every-n-orders.py",
           "path": "1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.py",
           "sha": "846a1398f55813b1e09b22e0774bf01756010bda",
-          "lastSyncedAt": "2026-11-30T10:26:20.228Z"
+          "lastSyncedAt": "2026-12-04T17:53:17.963Z"
         }
       ]
     }
