@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "suffix-array",
+    "name": "Suffix Array",
+    "tagId": "56698"
+  },
+  "updatedAt": "2026-12-04T17:54:00.381Z",
+  "problems": [
+    {
+      "frontendId": "3934",
+      "title": "Smallest Unique Subarray",
+      "slug": "smallest-unique-subarray",
+      "problemName": "3934-smallest-unique-subarray",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-unique-subarray/",
+      "folderPath": "3934-smallest-unique-subarray/",
+      "readmePath": "3934-smallest-unique-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3934-smallest-unique-subarray.py",
+          "path": "3934-smallest-unique-subarray/3934-smallest-unique-subarray.py",
+          "sha": "5f598f77d373e6f4f7af3dbf35a1c3786e5e253a",
+          "lastSyncedAt": "2026-12-04T17:54:00.381Z"
+        }
+      ]
+    }
+  ]
+}
