@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-10-29T16:27:47.751Z",
+  "updatedAt": "2026-12-04T17:54:21.804Z",
   "problems": [
     {
       "frontendId": "1625",
@@ -64,6 +64,26 @@
           "path": "2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.py",
           "sha": "18d8472713a287fbbac0b631b30161c29361f3ae",
           "lastSyncedAt": "2026-10-11T06:55:02.592Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3411",
+      "title": "Maximum Subarray With Equal Products",
+      "slug": "maximum-subarray-with-equal-products",
+      "problemName": "3411-maximum-subarray-with-equal-products",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray-with-equal-products/",
+      "folderPath": "3411-maximum-subarray-with-equal-products/",
+      "readmePath": "3411-maximum-subarray-with-equal-products/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3411-maximum-subarray-with-equal-products.py",
+          "path": "3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.py",
+          "sha": "9d53d549e2cde5fdc81ac76d2b0b72db74150582",
+          "lastSyncedAt": "2026-12-04T17:54:21.804Z"
         }
       ]
     },
