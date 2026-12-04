@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 96 | 23 | 46 | 27 |
+| 97 | 24 | 46 | 27 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 12 days | 49 |
+| 1 days | 12 days | 50 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-06 | 2 |
 | 2026-11-07 | 1 |
 | 2026-11-09 | 1 |
 | 2026-11-10 | 1 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-11-27 | 1 |
 | 2026-11-30 | 1 |
 | 2026-12-02 | 1 |
+| 2026-12-04 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 52 | 54% |
-| String | 36 | 38% |
+| String | 37 | 38% |
 | Hash Table | 22 | 23% |
 | Dynamic Programming | 21 | 22% |
-| Math | 14 | 15% |
-| Sliding Window | 12 | 13% |
-| Stack | 12 | 13% |
+| Math | 14 | 14% |
+| Sliding Window | 12 | 12% |
+| Stack | 12 | 12% |
 | Bracket Sequences | 11 | 11% |
 | Binary Search | 10 | 10% |
 | Greedy | 10 | 10% |
@@ -57,11 +57,11 @@ Contains topicwise list of solved problems.
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 11 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 7 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 8 |
 | [bubble-sort](Topics/bubble-sort/) | 0 |
 | [Combinatorics](Topics/combinatorics/) | 3 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 5 |
+| [Depth-First Search](Topics/depth-first-search/) | 6 |
 | [Design](Topics/design/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 22 |
@@ -94,8 +94,8 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 12 |
 | [Sorting](Topics/sorting/) | 11 |
 | [Stack](Topics/stack/) | 12 |
-| [String](Topics/string/) | 37 |
+| [String](Topics/string/) | 38 |
 | [Tree](Topics/tree/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 9 |
+| [Two Pointers](Topics/two-pointers/) | 10 |
 | [Union-Find](Topics/union-find/) | 4 |
 <!---LeetHub Summary End-->
