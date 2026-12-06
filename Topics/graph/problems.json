@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-04T17:53:29.935Z",
+  "updatedAt": "2026-12-06T08:38:19.992Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -44,6 +44,26 @@
           "path": "2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.py",
           "sha": "9e30a36b24393f786da0afeb57e04612ae47e567",
           "lastSyncedAt": "2026-12-04T17:53:29.935Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2097",
+      "title": "Valid Arrangement of Pairs",
+      "slug": "valid-arrangement-of-pairs",
+      "problemName": "2097-valid-arrangement-of-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+      "folderPath": "2097-valid-arrangement-of-pairs/",
+      "readmePath": "2097-valid-arrangement-of-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2097-valid-arrangement-of-pairs.py",
+          "path": "2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.py",
+          "sha": "4644f97f44c4990c032a600dd1997009af206778",
+          "lastSyncedAt": "2026-12-06T08:38:19.992Z"
         }
       ]
     },
