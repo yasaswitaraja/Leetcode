@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T17:54:33.665Z",
+  "updatedAt": "2026-12-06T08:38:19.992Z",
   "problems": [
     {
       "frontendId": "1",
@@ -624,6 +624,26 @@
           "path": "2090-k-radius-subarray-averages/2090-k-radius-subarray-averages.py",
           "sha": "4f5e0a9194c6ff2bea998c816349b80c3acbd000",
           "lastSyncedAt": "2026-09-30T12:07:35.280Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2097",
+      "title": "Valid Arrangement of Pairs",
+      "slug": "valid-arrangement-of-pairs",
+      "problemName": "2097-valid-arrangement-of-pairs",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+      "folderPath": "2097-valid-arrangement-of-pairs/",
+      "readmePath": "2097-valid-arrangement-of-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2097-valid-arrangement-of-pairs.py",
+          "path": "2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.py",
+          "sha": "4644f97f44c4990c032a600dd1997009af206778",
+          "lastSyncedAt": "2026-12-06T08:38:19.992Z"
         }
       ]
     },
