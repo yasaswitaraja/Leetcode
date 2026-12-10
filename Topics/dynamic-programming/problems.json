@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-07T14:34:54.571Z",
+  "updatedAt": "2026-12-10T15:39:19.877Z",
   "problems": [
     {
       "frontendId": "5",
@@ -303,7 +303,7 @@
           "filename": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py",
           "path": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py",
           "sha": "172c637d35cf7d00fd9c54021e33b956c195bff5",
-          "lastSyncedAt": "2026-12-07T14:34:54.571Z"
+          "lastSyncedAt": "2026-12-10T15:39:19.877Z"
         }
       ]
     },
