@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:43:51.362Z",
+  "updatedAt": "2026-12-10T15:44:02.296Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1063,7 +1063,7 @@
           "filename": "3364-minimum-positive-sum-subarray.py",
           "path": "3364-minimum-positive-sum-subarray/3364-minimum-positive-sum-subarray.py",
           "sha": "dbe7e58b29f79713e3598a4538f5c2c3fd496987",
-          "lastSyncedAt": "2026-11-14T16:00:58.076Z"
+          "lastSyncedAt": "2026-12-10T15:44:02.296Z"
         }
       ]
     },
