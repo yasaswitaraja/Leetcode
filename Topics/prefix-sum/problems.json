@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-10T15:42:16.885Z",
+  "updatedAt": "2026-12-10T15:43:51.362Z",
   "problems": [
     {
       "frontendId": "209",
@@ -44,6 +44,26 @@
           "path": "1352-product-of-the-last-k-numbers/1352-product-of-the-last-k-numbers.py",
           "sha": "ee3cc715cfb9ec902e36d803d967b64ad08ee12b",
           "lastSyncedAt": "2026-12-10T15:42:16.885Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1524",
+      "title": "Number of Sub-arrays With Odd Sum",
+      "slug": "number-of-sub-arrays-with-odd-sum",
+      "problemName": "1524-number-of-sub-arrays-with-odd-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/",
+      "folderPath": "1524-number-of-sub-arrays-with-odd-sum/",
+      "readmePath": "1524-number-of-sub-arrays-with-odd-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1524-number-of-sub-arrays-with-odd-sum.py",
+          "path": "1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.py",
+          "sha": "020b10534a5c8ca27b06ff3b5dba040fbd33f8f9",
+          "lastSyncedAt": "2026-12-10T15:43:51.362Z"
         }
       ]
     },
