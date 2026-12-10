@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T15:40:14.964Z",
+  "updatedAt": "2026-12-10T15:40:58.653Z",
   "problems": [
     {
       "frontendId": "1",
@@ -243,7 +243,7 @@
           "filename": "1357-apply-discount-every-n-orders.py",
           "path": "1357-apply-discount-every-n-orders/1357-apply-discount-every-n-orders.py",
           "sha": "846a1398f55813b1e09b22e0774bf01756010bda",
-          "lastSyncedAt": "2026-12-04T17:53:17.963Z"
+          "lastSyncedAt": "2026-12-10T15:40:58.653Z"
         }
       ]
     },
