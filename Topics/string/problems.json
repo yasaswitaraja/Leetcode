@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T15:42:36.133Z",
+  "updatedAt": "2026-12-10T15:42:44.434Z",
   "problems": [
     {
       "frontendId": "3",
@@ -764,6 +764,26 @@
           "path": "2914-minimum-number-of-changes-to-make-binary-string-beautiful/2914-minimum-number-of-changes-to-make-binary-string-beautiful.py",
           "sha": "5ce41709367a944023eeaae9ca4d9e8fa10c231b",
           "lastSyncedAt": "2026-11-19T02:01:37.857Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3331",
+      "title": "Find Subtree Sizes After Changes",
+      "slug": "find-subtree-sizes-after-changes",
+      "problemName": "3331-find-subtree-sizes-after-changes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-subtree-sizes-after-changes/",
+      "folderPath": "3331-find-subtree-sizes-after-changes/",
+      "readmePath": "3331-find-subtree-sizes-after-changes/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3331-find-subtree-sizes-after-changes.py",
+          "path": "3331-find-subtree-sizes-after-changes/3331-find-subtree-sizes-after-changes.py",
+          "sha": "b75cbc980c52c6ccd10121d627ad035b1f959209",
+          "lastSyncedAt": "2026-12-10T15:42:44.434Z"
         }
       ]
     },
