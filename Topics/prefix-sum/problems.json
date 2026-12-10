@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-10T15:39:12.603Z",
+  "updatedAt": "2026-12-10T15:42:16.885Z",
   "problems": [
     {
       "frontendId": "209",
@@ -43,7 +43,7 @@
           "filename": "1352-product-of-the-last-k-numbers.py",
           "path": "1352-product-of-the-last-k-numbers/1352-product-of-the-last-k-numbers.py",
           "sha": "ee3cc715cfb9ec902e36d803d967b64ad08ee12b",
-          "lastSyncedAt": "2026-12-04T17:54:33.665Z"
+          "lastSyncedAt": "2026-12-10T15:42:16.885Z"
         }
       ]
     },
