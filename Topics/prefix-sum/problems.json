@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-04T17:54:33.665Z",
+  "updatedAt": "2026-12-10T15:39:12.603Z",
   "problems": [
     {
       "frontendId": "209",
@@ -104,6 +104,26 @@
           "path": "2106-maximum-fruits-harvested-after-at-most-k-steps/2106-maximum-fruits-harvested-after-at-most-k-steps.py",
           "sha": "bc10a64cc949f0209bb6780a8ff1518d7a34a8d2",
           "lastSyncedAt": "2026-09-30T12:06:34.346Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "2256-minimum-average-difference/",
+      "readmePath": "2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2256-minimum-average-difference.py",
+          "path": "2256-minimum-average-difference/2256-minimum-average-difference.py",
+          "sha": "fa1371f0b0e3505e5dd0394b15121c046c487506",
+          "lastSyncedAt": "2026-12-10T15:39:12.603Z"
         }
       ]
     },
