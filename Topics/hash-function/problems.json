@@ -5,7 +5,7 @@
     "name": "Hash Function",
     "tagId": "61065"
   },
-  "updatedAt": "2026-12-04T17:54:00.381Z",
+  "updatedAt": "2026-12-10T15:41:44.024Z",
   "problems": [
     {
       "frontendId": "3934",
@@ -23,7 +23,7 @@
           "filename": "3934-smallest-unique-subarray.py",
           "path": "3934-smallest-unique-subarray/3934-smallest-unique-subarray.py",
           "sha": "5f598f77d373e6f4f7af3dbf35a1c3786e5e253a",
-          "lastSyncedAt": "2026-12-04T17:54:00.381Z"
+          "lastSyncedAt": "2026-12-10T15:41:44.024Z"
         }
       ]
     }
