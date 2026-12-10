@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:42:44.434Z",
+  "updatedAt": "2026-12-10T15:43:05.600Z",
   "problems": [
     {
       "frontendId": "1",
@@ -884,6 +884,26 @@
           "path": "2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.py",
           "sha": "9279d5c328045a8293fe1ea1667a70fe85ce91ed",
           "lastSyncedAt": "2026-10-15T07:37:04.063Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3041",
+      "title": "Maximize Consecutive Elements in an Array After Modification",
+      "slug": "maximize-consecutive-elements-in-an-array-after-modification",
+      "problemName": "3041-maximize-consecutive-elements-in-an-array-after-modification",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/",
+      "folderPath": "3041-maximize-consecutive-elements-in-an-array-after-modification/",
+      "readmePath": "3041-maximize-consecutive-elements-in-an-array-after-modification/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3041-maximize-consecutive-elements-in-an-array-after-modification.py",
+          "path": "3041-maximize-consecutive-elements-in-an-array-after-modification/3041-maximize-consecutive-elements-in-an-array-after-modification.py",
+          "sha": "f1dfb81db809143eebd2b5b4c73834c789580d99",
+          "lastSyncedAt": "2026-12-10T15:43:05.600Z"
         }
       ]
     },
