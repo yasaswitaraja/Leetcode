@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T08:38:19.992Z",
+  "updatedAt": "2026-12-10T15:38:10.352Z",
   "problems": [
     {
       "frontendId": "1",
@@ -684,6 +684,26 @@
           "path": "2267-check-if-there-is-a-valid-parentheses-string-path/2267-check-if-there-is-a-valid-parentheses-string-path.py",
           "sha": "0469949eb363c990f050342ccd353a85e838f8ff",
           "lastSyncedAt": "2026-10-03T03:30:59.886Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2295",
+      "title": "Replace Elements in an Array",
+      "slug": "replace-elements-in-an-array",
+      "problemName": "2295-replace-elements-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-elements-in-an-array/",
+      "folderPath": "2295-replace-elements-in-an-array/",
+      "readmePath": "2295-replace-elements-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2295-replace-elements-in-an-array.py",
+          "path": "2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.py",
+          "sha": "2e1416b61d2c83a69c32fa250627bfd0f288d71e",
+          "lastSyncedAt": "2026-12-10T15:38:10.352Z"
         }
       ]
     },
