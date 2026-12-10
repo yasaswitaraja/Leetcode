@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T15:41:37.391Z",
+  "updatedAt": "2026-12-10T15:42:02.320Z",
   "problems": [
     {
       "frontendId": "12",
@@ -223,7 +223,7 @@
           "filename": "3411-maximum-subarray-with-equal-products.py",
           "path": "3411-maximum-subarray-with-equal-products/3411-maximum-subarray-with-equal-products.py",
           "sha": "9d53d549e2cde5fdc81ac76d2b0b72db74150582",
-          "lastSyncedAt": "2026-12-04T17:54:21.804Z"
+          "lastSyncedAt": "2026-12-10T15:42:02.320Z"
         }
       ]
     },
