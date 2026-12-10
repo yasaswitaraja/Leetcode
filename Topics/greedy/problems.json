@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-10T15:41:28.287Z",
+  "updatedAt": "2026-12-10T15:43:31.703Z",
   "problems": [
     {
       "frontendId": "44",
@@ -164,6 +164,26 @@
           "path": "2472-maximum-number-of-non-overlapping-palindrome-substrings/2472-maximum-number-of-non-overlapping-palindrome-substrings.py",
           "sha": "40d09f6fc3b14519b67e8cd43bc0e101c5e33d7a",
           "lastSyncedAt": "2026-09-22T04:40:38.834Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2567",
+      "title": "Minimum Score by Changing Two Elements",
+      "slug": "minimum-score-by-changing-two-elements",
+      "problemName": "2567-minimum-score-by-changing-two-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-score-by-changing-two-elements/",
+      "folderPath": "2567-minimum-score-by-changing-two-elements/",
+      "readmePath": "2567-minimum-score-by-changing-two-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2567-minimum-score-by-changing-two-elements.py",
+          "path": "2567-minimum-score-by-changing-two-elements/2567-minimum-score-by-changing-two-elements.py",
+          "sha": "6efd3e678abc80c59ba58ffe823489f0ed689b0d",
+          "lastSyncedAt": "2026-12-10T15:43:31.703Z"
         }
       ]
     },
