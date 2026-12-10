@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T15:40:14.964Z",
+  "updatedAt": "2026-12-10T15:42:36.133Z",
   "problems": [
     {
       "frontendId": "3",
@@ -624,6 +624,26 @@
           "path": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py",
           "sha": "172c637d35cf7d00fd9c54021e33b956c195bff5",
           "lastSyncedAt": "2026-12-10T15:39:19.877Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2124",
+      "title": "Check if All A's Appears Before All B's",
+      "slug": "check-if-all-as-appears-before-all-bs",
+      "problemName": "2124-check-if-all-as-appears-before-all-bs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/",
+      "folderPath": "2124-check-if-all-as-appears-before-all-bs/",
+      "readmePath": "2124-check-if-all-as-appears-before-all-bs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2124-check-if-all-as-appears-before-all-bs.py",
+          "path": "2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.py",
+          "sha": "32f4818caca5ad551829eee79f2e11bc26135442",
+          "lastSyncedAt": "2026-12-10T15:42:36.133Z"
         }
       ]
     },
