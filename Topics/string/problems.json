@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-07T14:34:54.571Z",
+  "updatedAt": "2026-12-10T15:38:57.462Z",
   "problems": [
     {
       "frontendId": "3",
@@ -644,6 +644,26 @@
           "path": "2243-calculate-digit-sum-of-a-string/2243-calculate-digit-sum-of-a-string.py",
           "sha": "472e1638479deae928ec0650e83463ee48eef3fc",
           "lastSyncedAt": "2026-11-16T17:18:37.286Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2301",
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "problemName": "2301-match-substring-after-replacement",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+      "folderPath": "2301-match-substring-after-replacement/",
+      "readmePath": "2301-match-substring-after-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2301-match-substring-after-replacement.py",
+          "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.py",
+          "sha": "7a2ff2869a36df745dc81ed6fbd42d9b14859755",
+          "lastSyncedAt": "2026-12-10T15:38:57.462Z"
         }
       ]
     },
