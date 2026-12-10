@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-04T17:52:28.983Z",
+  "updatedAt": "2026-12-10T15:39:53.129Z",
   "problems": [
     {
       "frontendId": "5",
@@ -203,7 +203,7 @@
           "filename": "3884-first-matching-character-from-both-ends.py",
           "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.py",
           "sha": "855fb005e9ef2c5544127bd1db15498366193a07",
-          "lastSyncedAt": "2026-12-04T17:52:28.983Z"
+          "lastSyncedAt": "2026-12-10T15:39:53.129Z"
         }
       ]
     }
