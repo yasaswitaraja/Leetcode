@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T15:42:16.885Z",
+  "updatedAt": "2026-12-10T15:43:51.362Z",
   "problems": [
     {
       "frontendId": "12",
@@ -124,6 +124,26 @@
           "path": "1401-circle-and-rectangle-overlapping/1401-circle-and-rectangle-overlapping.py",
           "sha": "dd409ca06b47fe59d9775f0dd986bdfbd85cdbac",
           "lastSyncedAt": "2026-09-22T04:41:25.965Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1524",
+      "title": "Number of Sub-arrays With Odd Sum",
+      "slug": "number-of-sub-arrays-with-odd-sum",
+      "problemName": "1524-number-of-sub-arrays-with-odd-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/",
+      "folderPath": "1524-number-of-sub-arrays-with-odd-sum/",
+      "readmePath": "1524-number-of-sub-arrays-with-odd-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1524-number-of-sub-arrays-with-odd-sum.py",
+          "path": "1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.py",
+          "sha": "020b10534a5c8ca27b06ff3b5dba040fbd33f8f9",
+          "lastSyncedAt": "2026-12-10T15:43:51.362Z"
         }
       ]
     },
