@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T15:40:58.653Z",
+  "updatedAt": "2026-12-10T15:41:15.217Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1323,7 +1323,7 @@
           "filename": "3947-maximum-number-of-items-from-sale-ii.py",
           "path": "3947-maximum-number-of-items-from-sale-ii/3947-maximum-number-of-items-from-sale-ii.py",
           "sha": "d4b7b6cf9d62c278c54e84f355ce0beb3981b172",
-          "lastSyncedAt": "2026-12-04T17:53:33.843Z"
+          "lastSyncedAt": "2026-12-10T15:41:15.217Z"
         }
       ]
     },
