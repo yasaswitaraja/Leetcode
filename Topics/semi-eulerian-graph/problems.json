@@ -5,7 +5,7 @@
     "name": "Semi-Eulerian Graph",
     "tagId": "122062"
   },
-  "updatedAt": "2026-12-10T15:39:35.447Z",
+  "updatedAt": "2026-12-11T11:38:51.850Z",
   "problems": [
     {
       "frontendId": "2097",
@@ -23,7 +23,7 @@
           "filename": "2097-valid-arrangement-of-pairs.py",
           "path": "2097-valid-arrangement-of-pairs/2097-valid-arrangement-of-pairs.py",
           "sha": "4644f97f44c4990c032a600dd1997009af206778",
-          "lastSyncedAt": "2026-12-10T15:39:35.447Z"
+          "lastSyncedAt": "2026-12-11T11:38:51.850Z"
         }
       ]
     }
