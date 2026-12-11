@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T11:40:04.377Z",
+  "updatedAt": "2026-12-11T11:40:43.330Z",
   "problems": [
     {
       "frontendId": "1",
@@ -543,7 +543,7 @@
           "filename": "3934-smallest-unique-subarray.py",
           "path": "3934-smallest-unique-subarray/3934-smallest-unique-subarray.py",
           "sha": "5f598f77d373e6f4f7af3dbf35a1c3786e5e253a",
-          "lastSyncedAt": "2026-12-10T15:41:44.024Z"
+          "lastSyncedAt": "2026-12-11T11:40:43.330Z"
         }
       ]
     }
