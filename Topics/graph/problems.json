@@ -5,7 +5,7 @@
     "name": "Graph Theory",
     "tagId": "24"
   },
-  "updatedAt": "2026-12-11T11:39:11.732Z",
+  "updatedAt": "2026-12-11T11:40:13.235Z",
   "problems": [
     {
       "frontendId": "1203",
@@ -43,7 +43,7 @@
           "filename": "2076-process-restricted-friend-requests.py",
           "path": "2076-process-restricted-friend-requests/2076-process-restricted-friend-requests.py",
           "sha": "9e30a36b24393f786da0afeb57e04612ae47e567",
-          "lastSyncedAt": "2026-12-10T15:41:09.206Z"
+          "lastSyncedAt": "2026-12-11T11:40:13.235Z"
         }
       ]
     },
