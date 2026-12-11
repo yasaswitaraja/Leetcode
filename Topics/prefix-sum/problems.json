@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-10T15:44:02.296Z",
+  "updatedAt": "2026-12-11T11:38:28.942Z",
   "problems": [
     {
       "frontendId": "209",
@@ -143,7 +143,7 @@
           "filename": "2256-minimum-average-difference.py",
           "path": "2256-minimum-average-difference/2256-minimum-average-difference.py",
           "sha": "fa1371f0b0e3505e5dd0394b15121c046c487506",
-          "lastSyncedAt": "2026-12-10T15:39:12.603Z"
+          "lastSyncedAt": "2026-12-11T11:38:28.942Z"
         }
       ]
     },
