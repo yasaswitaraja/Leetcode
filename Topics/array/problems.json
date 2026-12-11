@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T11:38:09.225Z",
+  "updatedAt": "2026-12-11T11:38:18.266Z",
   "problems": [
     {
       "frontendId": "1",
@@ -763,7 +763,7 @@
           "filename": "2301-match-substring-after-replacement.py",
           "path": "2301-match-substring-after-replacement/2301-match-substring-after-replacement.py",
           "sha": "7a2ff2869a36df745dc81ed6fbd42d9b14859755",
-          "lastSyncedAt": "2026-12-10T15:38:57.462Z"
+          "lastSyncedAt": "2026-12-11T11:38:18.266Z"
         }
       ]
     },
