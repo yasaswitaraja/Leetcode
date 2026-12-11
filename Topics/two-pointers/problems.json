@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-10T15:43:19.019Z",
+  "updatedAt": "2026-12-11T11:37:35.443Z",
   "problems": [
     {
       "frontendId": "5",
@@ -204,6 +204,26 @@
           "path": "3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.py",
           "sha": "855fb005e9ef2c5544127bd1db15498366193a07",
           "lastSyncedAt": "2026-12-10T15:39:53.129Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3983",
+      "title": "Subsequence After One Replacement",
+      "slug": "subsequence-after-one-replacement",
+      "problemName": "3983-subsequence-after-one-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+      "folderPath": "3983-subsequence-after-one-replacement/",
+      "readmePath": "3983-subsequence-after-one-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3983-subsequence-after-one-replacement.py",
+          "path": "3983-subsequence-after-one-replacement/3983-subsequence-after-one-replacement.py",
+          "sha": "889823010aa5a44d0524d4bd221ac8855c526eca",
+          "lastSyncedAt": "2026-12-11T11:37:35.443Z"
         }
       ]
     }
