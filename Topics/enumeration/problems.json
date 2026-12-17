@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-11T11:40:59.615Z",
+  "updatedAt": "2026-12-17T16:57:55.025Z",
   "problems": [
     {
       "frontendId": "1625",
@@ -104,6 +104,26 @@
           "path": "3483-unique-3-digit-even-numbers/3483-unique-3-digit-even-numbers.py",
           "sha": "9241fd49007ea1e5d61512d2f8a2f06707fff521",
           "lastSyncedAt": "2026-09-22T04:41:57.836Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3872",
+      "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+      "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "problemName": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
+      "folderPath": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element/",
+      "readmePath": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py",
+          "path": "3872-longest-arithmetic-sequence-after-changing-at-most-one-element/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py",
+          "sha": "80b56858f8775e6e527087c5b5968d3e0c86ff6b",
+          "lastSyncedAt": "2026-12-17T16:57:55.025Z"
         }
       ]
     }
