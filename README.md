@@ -5,19 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 112 | 27 | 53 | 32 |
+| 116 | 27 | 57 | 32 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 6 days | 12 days | 64 |
+| 2 days | 12 days | 67 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-24 | 1 |
-| 2026-11-25 | 1 |
-| 2026-11-26 | 1 |
 | 2026-11-27 | 1 |
 | 2026-11-29 | 1 |
 | 2026-11-30 | 1 |
@@ -29,27 +26,30 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
+| 2026-12-12 | 1 |
+| 2026-12-16 | 2 |
+| 2026-12-17 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 62 | 55% |
-| String | 42 | 38% |
-| Hash Table | 26 | 23% |
-| Dynamic Programming | 23 | 21% |
-| Math | 17 | 15% |
-| Sliding Window | 13 | 12% |
-| Stack | 13 | 12% |
-| Binary Search | 11 | 10% |
-| Bracket Sequences | 11 | 10% |
-| Greedy | 11 | 10% |
+| Array | 66 | 57% |
+| String | 42 | 36% |
+| Hash Table | 26 | 22% |
+| Dynamic Programming | 24 | 21% |
+| Math | 18 | 16% |
+| Sliding Window | 13 | 11% |
+| Stack | 13 | 11% |
+| Greedy | 12 | 10% |
+| Sorting | 12 | 10% |
+| Binary Search | 11 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 71 |
+| [Array](Topics/array/) | 75 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 13 |
@@ -57,16 +57,16 @@ Contains topicwise list of solved problems.
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 7 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 11 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 8 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 9 |
 | [bubble-sort](Topics/bubble-sort/) | 0 |
 | [Combinatorics](Topics/combinatorics/) | 3 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 8 |
+| [Depth-First Search](Topics/depth-first-search/) | 9 |
 | [Design](Topics/design/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 25 |
-| [Enumeration](Topics/enumeration/) | 5 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 26 |
+| [Enumeration](Topics/enumeration/) | 6 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
 | [Eulerian Path](Topics/eulerian-path/) | 1 |
@@ -74,15 +74,15 @@ Contains topicwise list of solved problems.
 | [Geometry](Topics/geometry/) | 1 |
 | [Graph Theory](Topics/graph/) | 5 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Greedy](Topics/greedy/) | 14 |
+| [Greedy](Topics/greedy/) | 15 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 27 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 7 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 18 |
-| [Matrix](Topics/matrix/) | 5 |
+| [Math](Topics/math/) | 19 |
+| [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
@@ -99,7 +99,7 @@ Contains topicwise list of solved problems.
 | [Shortest Path](Topics/shortest-path/) | 2 |
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 13 |
-| [Sorting](Topics/sorting/) | 14 |
+| [Sorting](Topics/sorting/) | 15 |
 | [Stack](Topics/stack/) | 13 |
 | [String](Topics/string/) | 44 |
 | [String Matching](Topics/string-matching/) | 1 |
