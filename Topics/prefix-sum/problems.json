@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-11T11:41:12.733Z",
+  "updatedAt": "2026-12-18T16:31:50.740Z",
   "problems": [
     {
       "frontendId": "209",
@@ -184,6 +184,26 @@
           "path": "3364-minimum-positive-sum-subarray/3364-minimum-positive-sum-subarray.py",
           "sha": "dbe7e58b29f79713e3598a4538f5c2c3fd496987",
           "lastSyncedAt": "2026-12-10T15:44:02.296Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3500",
+      "title": "Minimum Cost to Divide Array Into Subarrays",
+      "slug": "minimum-cost-to-divide-array-into-subarrays",
+      "problemName": "3500-minimum-cost-to-divide-array-into-subarrays",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+      "folderPath": "3500-minimum-cost-to-divide-array-into-subarrays/",
+      "readmePath": "3500-minimum-cost-to-divide-array-into-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3500-minimum-cost-to-divide-array-into-subarrays.py",
+          "path": "3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.py",
+          "sha": "4ce47a3def7307c8238d046296dbd6d0606ce67f",
+          "lastSyncedAt": "2026-12-18T16:31:50.740Z"
         }
       ]
     },
