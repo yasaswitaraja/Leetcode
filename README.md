@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 118 | 28 | 57 | 33 |
+| 119 | 28 | 58 | 33 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 12 days | 69 |
+| 5 days | 12 days | 70 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-30 | 1 |
 | 2026-12-02 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-06 | 1 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-17 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
+| 2026-12-20 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 68 | 58% |
+| Array | 69 | 58% |
 | String | 43 | 36% |
 | Hash Table | 26 | 22% |
 | Dynamic Programming | 25 | 21% |
 | Math | 18 | 15% |
+| Stack | 14 | 12% |
 | Sliding Window | 13 | 11% |
-| Stack | 13 | 11% |
 | Greedy | 12 | 10% |
 | Prefix Sum | 12 | 10% |
 | Sorting | 12 | 10% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 77 |
+| [Array](Topics/array/) | 78 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 13 |
@@ -86,7 +86,7 @@ Contains topicwise list of solved problems.
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
-| [Monotonic Stack](Topics/monotonic-stack/) | 2 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 3 |
 | [Number Theory](Topics/number-theory/) | 2 |
 | [Ordered Set](Topics/ordered-set/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 12 |
@@ -101,7 +101,7 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 6 |
 | [Sliding Window](Topics/sliding-window/) | 13 |
 | [Sorting](Topics/sorting/) | 15 |
-| [Stack](Topics/stack/) | 13 |
+| [Stack](Topics/stack/) | 14 |
 | [String](Topics/string/) | 45 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
