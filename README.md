@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 119 | 28 | 58 | 33 |
+| 120 | 28 | 58 | 34 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 5 days | 12 days | 70 |
+| 6 days | 12 days | 71 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-02 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-06 | 1 |
 | 2026-12-07 | 1 |
@@ -29,15 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-18 | 1 |
 | 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
+| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 69 | 58% |
-| String | 43 | 36% |
+| Array | 69 | 57% |
+| String | 44 | 37% |
+| Dynamic Programming | 26 | 22% |
 | Hash Table | 26 | 22% |
-| Dynamic Programming | 25 | 21% |
 | Math | 18 | 15% |
 | Stack | 14 | 12% |
 | Sliding Window | 13 | 11% |
@@ -65,7 +65,7 @@ Contains topicwise list of solved problems.
 | [Design](Topics/design/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 27 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 28 |
 | [Enumeration](Topics/enumeration/) | 6 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
@@ -102,7 +102,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 13 |
 | [Sorting](Topics/sorting/) | 15 |
 | [Stack](Topics/stack/) | 14 |
-| [String](Topics/string/) | 45 |
+| [String](Topics/string/) | 46 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
