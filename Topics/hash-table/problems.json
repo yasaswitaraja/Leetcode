@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-22T05:15:08.040Z",
+  "updatedAt": "2026-12-23T02:37:36.285Z",
   "problems": [
     {
       "frontendId": "1",
@@ -324,6 +324,26 @@
           "path": "1807-evaluate-the-bracket-pairs-of-a-string/1807-evaluate-the-bracket-pairs-of-a-string.py",
           "sha": "30af60f73e71d73ad092561068b5adc0bd0689b7",
           "lastSyncedAt": "2026-09-30T12:06:40.945Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2262",
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "problemName": "2262-total-appeal-of-a-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/total-appeal-of-a-string/",
+      "folderPath": "2262-total-appeal-of-a-string/",
+      "readmePath": "2262-total-appeal-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2262-total-appeal-of-a-string.py",
+          "path": "2262-total-appeal-of-a-string/2262-total-appeal-of-a-string.py",
+          "sha": "b49d59ac58c696f77238a2a7c0154129de0e764e",
+          "lastSyncedAt": "2026-12-23T02:37:36.285Z"
         }
       ]
     },
