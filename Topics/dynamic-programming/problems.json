@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-21T16:45:04.879Z",
+  "updatedAt": "2026-12-23T02:37:36.285Z",
   "problems": [
     {
       "frontendId": "5",
@@ -344,6 +344,26 @@
           "path": "2086-minimum-number-of-food-buckets-to-feed-the-hamsters/2086-minimum-number-of-food-buckets-to-feed-the-hamsters.py",
           "sha": "172c637d35cf7d00fd9c54021e33b956c195bff5",
           "lastSyncedAt": "2026-12-11T11:38:34.806Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2262",
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "problemName": "2262-total-appeal-of-a-string",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/total-appeal-of-a-string/",
+      "folderPath": "2262-total-appeal-of-a-string/",
+      "readmePath": "2262-total-appeal-of-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2262-total-appeal-of-a-string.py",
+          "path": "2262-total-appeal-of-a-string/2262-total-appeal-of-a-string.py",
+          "sha": "b49d59ac58c696f77238a2a7c0154129de0e764e",
+          "lastSyncedAt": "2026-12-23T02:37:36.285Z"
         }
       ]
     },
