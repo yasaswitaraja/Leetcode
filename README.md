@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 120 | 28 | 58 | 34 |
+| 121 | 28 | 58 | 35 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 6 days | 12 days | 71 |
+| 1 days | 12 days | 72 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-04 | 1 |
 | 2026-12-06 | 1 |
 | 2026-12-07 | 1 |
 | 2026-12-08 | 1 |
@@ -29,15 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
+| 2026-12-23 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 69 | 57% |
-| String | 44 | 37% |
-| Dynamic Programming | 26 | 22% |
-| Hash Table | 26 | 22% |
+| String | 45 | 37% |
+| Dynamic Programming | 27 | 22% |
+| Hash Table | 27 | 22% |
 | Math | 18 | 15% |
 | Stack | 14 | 12% |
 | Sliding Window | 13 | 11% |
@@ -65,7 +65,7 @@ Contains topicwise list of solved problems.
 | [Design](Topics/design/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 28 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 29 |
 | [Enumeration](Topics/enumeration/) | 6 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Eulerian Circuit](Topics/eulerian-circuit/) | 1 |
@@ -76,7 +76,7 @@ Contains topicwise list of solved problems.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 15 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 27 |
+| [Hash Table](Topics/hash-table/) | 29 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 7 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
@@ -102,7 +102,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 13 |
 | [Sorting](Topics/sorting/) | 15 |
 | [Stack](Topics/stack/) | 14 |
-| [String](Topics/string/) | 46 |
+| [String](Topics/string/) | 47 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
