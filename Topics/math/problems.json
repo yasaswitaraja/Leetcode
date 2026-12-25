@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T15:18:23.065Z",
+  "updatedAt": "2026-12-25T16:52:28.016Z",
   "problems": [
     {
       "frontendId": "12",
@@ -64,6 +64,26 @@
           "path": "0029-divide-two-integers/0029-divide-two-integers.py",
           "sha": "ccd83430b5c1dd9e69819421a773ff2fa2fad85a",
           "lastSyncedAt": "2026-09-30T12:08:12.209Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "672",
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "problemName": "0672-bulb-switcher-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+      "folderPath": "0672-bulb-switcher-ii/",
+      "readmePath": "0672-bulb-switcher-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0672-bulb-switcher-ii.py",
+          "path": "0672-bulb-switcher-ii/0672-bulb-switcher-ii.py",
+          "sha": "0fc4ffd6507d84e5968d179d2b13c8c2621a1263",
+          "lastSyncedAt": "2026-12-25T16:52:28.016Z"
         }
       ]
     },
