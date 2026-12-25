@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 121 | 28 | 58 | 35 |
+| 122 | 28 | 59 | 35 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 12 days | 72 |
+| 1 days | 12 days | 73 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-06 | 1 |
 | 2026-12-07 | 1 |
 | 2026-12-08 | 1 |
 | 2026-12-09 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
 | 2026-12-23 | 1 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
@@ -38,8 +38,8 @@ Contains topicwise list of solved problems.
 | String | 45 | 37% |
 | Dynamic Programming | 27 | 22% |
 | Hash Table | 27 | 22% |
-| Math | 18 | 15% |
-| Stack | 14 | 12% |
+| Math | 19 | 16% |
+| Stack | 14 | 11% |
 | Sliding Window | 13 | 11% |
 | Greedy | 12 | 10% |
 | Prefix Sum | 12 | 10% |
@@ -55,13 +55,13 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 13 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 7 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 8 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 11 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 9 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 10 |
 | [bubble-sort](Topics/bubble-sort/) | 0 |
 | [Combinatorics](Topics/combinatorics/) | 3 |
 | [Data Stream](Topics/data-stream/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 9 |
+| [Depth-First Search](Topics/depth-first-search/) | 10 |
 | [Design](Topics/design/) | 2 |
 | [Directed Acyclic Graph](Topics/directed-acyclic-graph/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
@@ -82,7 +82,7 @@ Contains topicwise list of solved problems.
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 19 |
+| [Math](Topics/math/) | 20 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
