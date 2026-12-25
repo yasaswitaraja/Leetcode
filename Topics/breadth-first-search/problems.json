@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-15T18:42:23.923Z",
+  "updatedAt": "2026-12-25T16:52:28.016Z",
   "problems": [
     {
       "frontendId": "301",
@@ -24,6 +24,26 @@
           "path": "0301-remove-invalid-parentheses/0301-remove-invalid-parentheses.py",
           "sha": "943fd3f9b610055e1756e7e01dd437a1bf820322",
           "lastSyncedAt": "2026-10-07T04:54:11.506Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "672",
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "problemName": "0672-bulb-switcher-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+      "folderPath": "0672-bulb-switcher-ii/",
+      "readmePath": "0672-bulb-switcher-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0672-bulb-switcher-ii.py",
+          "path": "0672-bulb-switcher-ii/0672-bulb-switcher-ii.py",
+          "sha": "0fc4ffd6507d84e5968d179d2b13c8c2621a1263",
+          "lastSyncedAt": "2026-12-25T16:52:28.016Z"
         }
       ]
     },
