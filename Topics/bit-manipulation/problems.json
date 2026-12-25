@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-10-28T11:40:41.735Z",
+  "updatedAt": "2026-12-25T16:52:28.016Z",
   "problems": [
     {
       "frontendId": "29",
@@ -44,6 +44,26 @@
           "path": "0190-reverse-bits/0190-reverse-bits.py",
           "sha": "6b1c5e49829d948cbf352aa13b77e390e30ad869",
           "lastSyncedAt": "2026-09-30T12:11:58.448Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "672",
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "problemName": "0672-bulb-switcher-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+      "folderPath": "0672-bulb-switcher-ii/",
+      "readmePath": "0672-bulb-switcher-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0672-bulb-switcher-ii.py",
+          "path": "0672-bulb-switcher-ii/0672-bulb-switcher-ii.py",
+          "sha": "0fc4ffd6507d84e5968d179d2b13c8c2621a1263",
+          "lastSyncedAt": "2026-12-25T16:52:28.016Z"
         }
       ]
     },
