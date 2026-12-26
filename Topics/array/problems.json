@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-20T16:49:50.152Z",
+  "updatedAt": "2026-12-26T15:42:21.299Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1404,6 +1404,26 @@
           "path": "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py",
           "sha": "ca47e526c9e93af71798c9018c41b5908611a2e4",
           "lastSyncedAt": "2026-12-17T16:59:38.182Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3842",
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "problemName": "3842-toggle-light-bulbs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+      "folderPath": "3842-toggle-light-bulbs/",
+      "readmePath": "3842-toggle-light-bulbs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3842-toggle-light-bulbs.py",
+          "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.py",
+          "sha": "7097ed66d7e761b1e4c40e86362b231613430754",
+          "lastSyncedAt": "2026-12-26T15:42:21.299Z"
         }
       ]
     },
