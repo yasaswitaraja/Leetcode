@@ -5,8 +5,28 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-27T04:51:55.225Z",
+  "updatedAt": "2026-12-27T04:59:52.866Z",
   "problems": [
+    {
+      "frontendId": "1267",
+      "title": "Count Servers that Communicate",
+      "slug": "count-servers-that-communicate",
+      "problemName": "1267-count-servers-that-communicate",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-servers-that-communicate/",
+      "folderPath": "1267-count-servers-that-communicate/",
+      "readmePath": "1267-count-servers-that-communicate/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1267-count-servers-that-communicate.py",
+          "path": "1267-count-servers-that-communicate/1267-count-servers-that-communicate.py",
+          "sha": "71d599675de26708ffc561968e5ad72a70961797",
+          "lastSyncedAt": "2026-12-27T04:59:52.866Z"
+        }
+      ]
+    },
     {
       "frontendId": "3545",
       "title": "Minimum Deletions for At Most K Distinct Characters",
