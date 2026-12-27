@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-27T04:59:23.613Z",
+  "updatedAt": "2026-12-27T09:41:59.794Z",
   "problems": [
     {
       "frontendId": "12",
@@ -424,6 +424,26 @@
           "path": "3871-count-commas-in-range-ii/3871-count-commas-in-range-ii.py",
           "sha": "38d5fadf58fdf902e8ddb3fc1c2d72979237b02e",
           "lastSyncedAt": "2026-09-22T04:42:29.321Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "3894-traffic-signal-color/",
+      "readmePath": "3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3894-traffic-signal-color.py",
+          "path": "3894-traffic-signal-color/3894-traffic-signal-color.py",
+          "sha": "86c2d17e0b92049fc74f9a713f4949f282664a28",
+          "lastSyncedAt": "2026-12-27T09:41:59.794Z"
         }
       ]
     }
