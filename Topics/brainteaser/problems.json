@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "brainteaser",
+    "name": "Brainteaser",
+    "tagId": "32"
+  },
+  "updatedAt": "2026-12-27T04:51:32.321Z",
+  "problems": [
+    {
+      "frontendId": "319",
+      "title": "Bulb Switcher",
+      "slug": "bulb-switcher",
+      "problemName": "0319-bulb-switcher",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher/",
+      "folderPath": "0319-bulb-switcher/",
+      "readmePath": "0319-bulb-switcher/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0319-bulb-switcher.py",
+          "path": "0319-bulb-switcher/0319-bulb-switcher.py",
+          "sha": "b29e9726ac06aff8b8a390923c1ccbdf51c8d3be",
+          "lastSyncedAt": "2026-12-27T04:51:32.321Z"
+        }
+      ]
+    }
+  ]
+}
