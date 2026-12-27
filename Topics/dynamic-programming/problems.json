@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-27T04:58:34.479Z",
+  "updatedAt": "2026-12-27T04:59:33.112Z",
   "problems": [
     {
       "frontendId": "5",
@@ -543,7 +543,7 @@
           "filename": "3693-climbing-stairs-ii.py",
           "path": "3693-climbing-stairs-ii/3693-climbing-stairs-ii.py",
           "sha": "fe9e200827ade0c66ed96c97bee2b433ae0ff8bf",
-          "lastSyncedAt": "2026-12-10T15:44:44.292Z"
+          "lastSyncedAt": "2026-12-27T04:59:33.112Z"
         }
       ]
     },
