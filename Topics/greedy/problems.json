@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-27T04:56:32.840Z",
+  "updatedAt": "2026-12-27T04:58:18.373Z",
   "problems": [
     {
       "frontendId": "44",
@@ -183,7 +183,7 @@
           "filename": "2567-minimum-score-by-changing-two-elements.py",
           "path": "2567-minimum-score-by-changing-two-elements/2567-minimum-score-by-changing-two-elements.py",
           "sha": "6efd3e678abc80c59ba58ffe823489f0ed689b0d",
-          "lastSyncedAt": "2026-12-10T15:43:31.703Z"
+          "lastSyncedAt": "2026-12-27T04:58:18.373Z"
         }
       ]
     },
