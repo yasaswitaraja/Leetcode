@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-27T04:51:55.225Z",
+  "updatedAt": "2026-12-27T04:52:13.407Z",
   "problems": [
     {
       "frontendId": "3",
@@ -643,7 +643,7 @@
           "filename": "2060-check-if-an-original-string-exists-given-two-encoded-strings.py",
           "path": "2060-check-if-an-original-string-exists-given-two-encoded-strings/2060-check-if-an-original-string-exists-given-two-encoded-strings.py",
           "sha": "0bbd6ec97ca1e344892fb4196a2312186538cfdf",
-          "lastSyncedAt": "2026-12-21T16:45:04.879Z"
+          "lastSyncedAt": "2026-12-27T04:52:13.407Z"
         }
       ]
     },
