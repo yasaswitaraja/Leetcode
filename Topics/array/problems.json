@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-27T04:52:31.271Z",
+  "updatedAt": "2026-12-27T04:52:39.278Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1203,7 +1203,7 @@
           "filename": "3500-minimum-cost-to-divide-array-into-subarrays.py",
           "path": "3500-minimum-cost-to-divide-array-into-subarrays/3500-minimum-cost-to-divide-array-into-subarrays.py",
           "sha": "4ce47a3def7307c8238d046296dbd6d0606ce67f",
-          "lastSyncedAt": "2026-12-18T16:31:50.740Z"
+          "lastSyncedAt": "2026-12-27T04:52:39.278Z"
         }
       ]
     },
