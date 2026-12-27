@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-19T05:42:48.628Z",
+  "updatedAt": "2026-12-27T04:52:31.271Z",
   "problems": [
     {
       "frontendId": "5",
@@ -163,7 +163,7 @@
           "filename": "1961-check-if-string-is-a-prefix-of-array.py",
           "path": "1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.py",
           "sha": "1c5fe2395b8fc7266fa1b0b9e329f2af970bc1d5",
-          "lastSyncedAt": "2026-12-19T05:42:48.628Z"
+          "lastSyncedAt": "2026-12-27T04:52:31.271Z"
         }
       ]
     },
