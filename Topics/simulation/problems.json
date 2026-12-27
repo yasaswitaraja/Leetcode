@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-27T04:59:39.896Z",
+  "updatedAt": "2026-12-27T09:41:59.794Z",
   "problems": [
     {
       "frontendId": "1606",
@@ -144,6 +144,26 @@
           "path": "3842-toggle-light-bulbs/3842-toggle-light-bulbs.py",
           "sha": "7097ed66d7e761b1e4c40e86362b231613430754",
           "lastSyncedAt": "2026-12-27T04:50:47.973Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3894",
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "problemName": "3894-traffic-signal-color",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+      "folderPath": "3894-traffic-signal-color/",
+      "readmePath": "3894-traffic-signal-color/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3894-traffic-signal-color.py",
+          "path": "3894-traffic-signal-color/3894-traffic-signal-color.py",
+          "sha": "86c2d17e0b92049fc74f9a713f4949f282664a28",
+          "lastSyncedAt": "2026-12-27T09:41:59.794Z"
         }
       ]
     }
