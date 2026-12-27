@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-27T04:57:21.990Z",
+  "updatedAt": "2026-12-27T04:58:34.479Z",
   "problems": [
     {
       "frontendId": "209",
@@ -63,7 +63,7 @@
           "filename": "1524-number-of-sub-arrays-with-odd-sum.py",
           "path": "1524-number-of-sub-arrays-with-odd-sum/1524-number-of-sub-arrays-with-odd-sum.py",
           "sha": "020b10534a5c8ca27b06ff3b5dba040fbd33f8f9",
-          "lastSyncedAt": "2026-12-10T15:43:51.362Z"
+          "lastSyncedAt": "2026-12-27T04:58:34.479Z"
         }
       ]
     },
