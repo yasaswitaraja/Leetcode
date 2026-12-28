@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 127 | 31 | 60 | 36 |
+| 128 | 31 | 61 | 36 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 12 days | 77 |
+| 4 days | 12 days | 78 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
@@ -29,27 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 2 |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
+| 2026-12-28 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 71 | 56% |
+| Array | 72 | 56% |
 | String | 47 | 37% |
 | Dynamic Programming | 28 | 22% |
 | Hash Table | 28 | 22% |
-| Math | 21 | 17% |
+| Math | 21 | 16% |
 | Stack | 14 | 11% |
+| Prefix Sum | 13 | 10% |
 | Sliding Window | 13 | 10% |
 | Sorting | 13 | 10% |
 | Greedy | 12 | 9% |
-| Prefix Sum | 12 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 80 |
+| [Array](Topics/array/) | 81 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 13 |
@@ -92,7 +92,7 @@ Contains topicwise list of solved problems.
 | [Monotonic Stack](Topics/monotonic-stack/) | 3 |
 | [Number Theory](Topics/number-theory/) | 2 |
 | [Ordered Set](Topics/ordered-set/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 12 |
+| [Prefix Sum](Topics/prefix-sum/) | 13 |
 | [Queue](Topics/queue/) | 2 |
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
