@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 128 | 31 | 61 | 36 |
+| 129 | 32 | 61 | 36 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 12 days | 78 |
+| 1 days | 12 days | 79 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
 | 2026-12-16 | 2 |
@@ -29,15 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
 | 2026-12-28 | 1 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 72 | 56% |
-| String | 47 | 37% |
+| Array | 73 | 57% |
+| String | 48 | 37% |
+| Hash Table | 29 | 22% |
 | Dynamic Programming | 28 | 22% |
-| Hash Table | 28 | 22% |
 | Math | 21 | 16% |
 | Stack | 14 | 11% |
 | Prefix Sum | 13 | 10% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 81 |
+| [Array](Topics/array/) | 82 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 13 |
@@ -62,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Breadth-First Search](Topics/breadth-first-search/) | 11 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Combinatorics](Topics/combinatorics/) | 3 |
-| [Counting](Topics/counting/) | 3 |
+| [Counting](Topics/counting/) | 4 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Depth-First Search](Topics/depth-first-search/) | 11 |
 | [Design](Topics/design/) | 2 |
@@ -79,7 +79,7 @@ Contains topicwise list of solved problems.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 16 |
 | [Hash Function](Topics/hash-function/) | 1 |
-| [Hash Table](Topics/hash-table/) | 31 |
+| [Hash Table](Topics/hash-table/) | 32 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 7 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
@@ -105,7 +105,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 13 |
 | [Sorting](Topics/sorting/) | 18 |
 | [Stack](Topics/stack/) | 14 |
-| [String](Topics/string/) | 50 |
+| [String](Topics/string/) | 51 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Topological Sort](Topics/topological-sort/) | 1 |
