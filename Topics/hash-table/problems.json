@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-27T05:01:04.181Z",
+  "updatedAt": "2026-12-30T12:25:22.447Z",
   "problems": [
     {
       "frontendId": "1",
@@ -344,6 +344,26 @@
           "path": "1807-evaluate-the-bracket-pairs-of-a-string/1807-evaluate-the-bracket-pairs-of-a-string.py",
           "sha": "30af60f73e71d73ad092561068b5adc0bd0689b7",
           "lastSyncedAt": "2026-09-30T12:06:40.945Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2053",
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "problemName": "2053-kth-distinct-string-in-an-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+      "folderPath": "2053-kth-distinct-string-in-an-array/",
+      "readmePath": "2053-kth-distinct-string-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2053-kth-distinct-string-in-an-array.py",
+          "path": "2053-kth-distinct-string-in-an-array/2053-kth-distinct-string-in-an-array.py",
+          "sha": "a85cb08f92fc9feb5e255916da2eb1451e363e74",
+          "lastSyncedAt": "2026-12-30T12:25:22.447Z"
         }
       ]
     },
