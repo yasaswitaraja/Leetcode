@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 129 | 32 | 61 | 36 |
+| 130 | 33 | 61 | 36 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 12 days | 79 |
+| 1 days | 12 days | 80 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
 | 2026-12-16 | 2 |
 | 2026-12-17 | 1 |
@@ -29,12 +28,13 @@ Contains topicwise list of solved problems.
 | 2026-12-27 | 1 |
 | 2026-12-28 | 1 |
 | 2026-12-30 | 1 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 73 | 57% |
+| Array | 73 | 56% |
 | String | 48 | 37% |
 | Hash Table | 29 | 22% |
 | Dynamic Programming | 28 | 22% |
@@ -43,7 +43,7 @@ Contains topicwise list of solved problems.
 | Prefix Sum | 13 | 10% |
 | Sliding Window | 13 | 10% |
 | Sorting | 13 | 10% |
-| Greedy | 12 | 9% |
+| Binary Search | 12 | 9% |
 
 ## Topics
 
@@ -52,7 +52,7 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 82 |
 | [Backtracking](Topics/backtracking/) | 4 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
-| [Binary Search](Topics/binary-search/) | 13 |
+| [Binary Search](Topics/binary-search/) | 14 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 8 |
@@ -82,6 +82,7 @@ Contains topicwise list of solved problems.
 | [Hash Table](Topics/hash-table/) | 32 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 7 |
 | [Inclusion-Exclusion Principle](Topics/inclusion-exclusion-principle/) | 1 |
+| [Interactive](Topics/interactive/) | 1 |
 | [Least Common Multiple](Topics/least-common-multiple/) | 1 |
 | [Li Chao Tree](Topics/li-chao-tree/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
